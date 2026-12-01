@@ -1,2 +1,2 @@
-print("hola este es mi primer programa")
+print("hola")
 print("2 + 2")
