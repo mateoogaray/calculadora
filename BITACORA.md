@@ -14,13 +14,14 @@ Qué busqué y dónde (con links): la IA me ayudo a sincronizar mi VS code para 
 Qué probé y qué pasó: cree nuevos archivos dentro de la carpeta calculadora (BITACORA y PROGRESO)
 Qué aprendí, con mis palabras: aprendi a crear un repositorio en github, hacer commits, crear archivos,
 Qué me quedó sin entender: me quedaron sin entender algunos comandos de git
-
+ 
 ## 01/12 · Capítulo 3
-Qué quería lograr:
-Qué busqué y dónde (con links):
-Qué probé y qué pasó:
-Qué aprendí, con mis palabras:
-Qué me quedó sin entender:
+Qué quería lograr: datos: variables y tipos
+Qué busqué y dónde (con links): hoy necesite mucha ayuda de la IA en la parte de usar el input, float y print
+https://gemini.google.com/app/df401f99f8033f39?hl=es&pli=1
+Qué probé y qué pasó: estuve probando con el modo interactivo de python 
+Qué aprendí, con mis palabras: aprendi los tipos de comandos primitivos y a leer un error en python
+Qué me quedó sin entender: el programa GO pero simplemente porque no lo intente 
 
 ## 01/12 · Capítulo 4
 Qué quería lograr:
